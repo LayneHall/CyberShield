@@ -1,0 +1,31 @@
+question_id,category,question,weight,critical,recommendation
+PW1,Password security,Does your organization require multifactor authentication (MFA) for email and admin accounts?,3,Y,Turn on MFA for all email and admin accounts.
+PW2,Password security,Do you require passwords of at least 12 characters?,2,N,Set a minimum password length of 12 characters.
+PW3,Password security,Do employees use a password manager?,1,N,Give staff a password manager so they stop reusing passwords.
+PW4,Password security,Are default passwords changed on all new devices?,2,N,Change default passwords on routers and devices before use.
+PW5,Password security,Are accounts locked after repeated failed logins?,1,N,Lock accounts after 5-10 failed login attempts.
+NW1,Network security,Does your organization use a properly configured firewall?,3,Y,Set up and configure a firewall on your network.
+NW2,Network security,Is your Wi-Fi protected with WPA2 or WPA3 encryption?,2,N,Switch your Wi-Fi to WPA2 or WPA3 with a strong passphrase.
+NW3,Network security,Is guest Wi-Fi kept separate from the business network?,1,N,Put guests on a separate Wi-Fi network.
+NW4,Network security,Do remote workers connect through a VPN?,2,N,Require a VPN for remote access to company systems.
+NW5,Network security,Is antivirus or endpoint protection installed on all computers?,2,N,Install endpoint protection on every work computer.
+DP1,Data protection,Is important data backed up regularly?,3,Y,Set up automatic backups and keep one copy offline.
+DP2,Data protection,Is sensitive data encrypted?,2,N,Encrypt laptops and files that hold sensitive data.
+DP3,Data protection,Have you tested restoring data from a backup in the last 6 months?,2,N,Test a backup restore at least twice a year.
+DP4,Data protection,Is old data securely deleted when no longer needed?,1,N,Create a schedule for securely deleting old data.
+DP5,Data protection,Do you know where all customer data is stored?,1,N,Make a list of every place customer data is stored.
+AC1,Access control,Are employee permissions reviewed regularly?,2,N,Review who has access to what every quarter.
+AC2,Access control,Is access removed on the same day an employee leaves?,3,Y,Create an offboarding checklist that removes access the same day.
+AC3,Access control,Do employees get only the access they need for their job?,2,N,Give each role only the access it needs (least privilege).
+AC4,Access control,Are admin accounts separate from everyday accounts?,2,N,Give admins a separate account for admin work only.
+AC5,Access control,Are shared accounts avoided?,1,N,Replace shared logins with individual accounts.
+SU1,Software updates,Are security patches installed regularly?,3,Y,Turn on automatic updates for operating systems and apps.
+SU2,Software updates,Is unsupported software (no longer updated by the vendor) replaced?,2,N,Replace software that no longer gets security updates.
+SU3,Software updates,Is router and device firmware kept up to date?,1,N,Check router and device firmware for updates every month.
+SU4,Software updates,Do you keep a list of all software in use?,1,N,Keep a simple list of all software and who owns it.
+SU5,Software updates,Are browsers and plugins kept up to date?,1,N,Turn on automatic browser updates.
+EA1,Employee awareness,Do employees receive cybersecurity awareness training?,3,Y,Run short security training for all staff at least once a year.
+EA2,Employee awareness,Do employees know how to report a suspicious email?,2,N,Set up one simple way to report suspicious emails.
+EA3,Employee awareness,Do you run practice phishing tests?,1,N,Run a practice phishing test every few months.
+EA4,Employee awareness,Is there a written security policy staff have read?,1,N,Write a one-page security policy and have staff sign it.
+EA5,Employee awareness,Do employees lock their screens when away?,1,N,Set screens to lock automatically after 5 minutes.

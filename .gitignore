@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cybershield.db
+reports/*
+!reports/.gitkeep
+.venv/
+venv/
+.DS_Store
