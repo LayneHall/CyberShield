@@ -59,7 +59,7 @@ All of these pass. They check the edges of our rules and other things likely to 
 
 The automated tests cover the logic. The window itself has to be clicked through. Claude ran the app under a virtual display on Dec 13 and got the same results as above (0 Low, 55 High, 34 Moderate, 11 High escalated, bad_input rejected with 3 messages, history and reopen working, chart saved).
 
-**We still need to do this on a real Windows or Mac computer before submitting.** Fill in the last column:
+**We still need to do this on a real Windows or Mac computer before submitting.** Fill in the last column with what actually shows up on screen. If something doesn't match, write down what you saw, because a mismatch you found is better evidence than a blank.
 
 | Step | Expected | What we saw |
 |---|---|---|
