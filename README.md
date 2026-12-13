@@ -4,7 +4,7 @@ A cybersecurity risk assessment for small businesses. Answer 30 yes/no-style que
 
 > Educational model only. Not an official security audit or certification.
 
-AI applications capstone project. Work in progress (due Dec 15, 2026).
+AI applications capstone project (due Dec 15, 2026).
 
 ## Folder layout
 
@@ -42,7 +42,7 @@ If `python` isn't recognized on Windows, try `py`. To check Tkinter works, run `
 1. **New assessment > Import CSV:** pick `sample_data/secure_org.csv`. You get 0/100, Low, no recommendations.
 2. Import `sample_data/vulnerable_org_v1.csv` (Riverside Dental, Nov 1). You get 55/100, High, 3 critical findings and the top 5 fixes.
 3. Import `sample_data/vulnerable_org_v2.csv` (same org, Dec 1). You get 34/100, Moderate.
-4. **History & compare:** search "Riverside Dental", Ctrl-click both rows and compare. Every category went down.
+4. **History & compare:** search "Riverside Dental", Ctrl-click both rows and compare. Overall drops 21 points: passwords, data and staff awareness improved, and the other three stayed the same.
 5. Open one row to see its dashboard again, then **Export report** to save a CSV.
 6. Import `sample_data/bad_input.csv`. The app refuses it and lists the 3 problems instead of crashing.
 
@@ -60,6 +60,10 @@ python -m unittest -v
 - `tests/test_database.py`: saving, reopening, history, compare and the chart (T8 plus problem cases).
 
 The GUI itself (T6, T7) is checked by hand. See LAYNE_NOTES.md for expected vs. actual results.
+
+## Submission documents
+
+In `docs/`: the strategic impact memo, test evidence (expected vs. actual), AI use memo, contribution notes, a code explainer and the presentation plan. Start with `docs/SUBMISSION_CHECKLIST.md`.
 
 ## Who built what
 
