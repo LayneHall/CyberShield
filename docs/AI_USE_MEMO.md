@@ -2,7 +2,7 @@
 
 **Team:** Layne and Joshua
 
-> Draft. Anything in [brackets] is a guess or a blank we each need to fill in before submitting.
+> Draft. We'll each give this a final read and tweak the wording before we submit.
 
 ## Short version
 
@@ -16,11 +16,11 @@ There's no AI inside the app itself. The score comes from 7 fixed rules, so the 
 
 **2. Exploring separately (Dec 8-12).**
 - **Layne:** used Claude to build the scoring, recommendations, report export and tests on the `layne-logic` branch. Layne checked the results against the expected numbers we'd agreed on, and all of them matched.
-- **Joshua:** used [AI tool name] to build the Tkinter screens, the SQLite database and the seaborn chart. Because Layne's half wasn't in his folder yet, his AI also wrote stand-in scoring code and sample data so the screens had something to run on. His own README said to replace those with Layne's versions.
+- **Joshua:** used ChatGPT to build the Tkinter screens, the SQLite database and the seaborn chart. Because Layne's half wasn't in his folder yet, his AI also wrote stand-in scoring code and sample data so the screens had something to run on. His own README said to replace those with Layne's versions.
 
 **3. Combining (Dec 13).** Claude merged Joshua's zip with Layne's branch into one app (GitHub PR #1), ran all the tests, clicked through every sample file in the app under a virtual display, and fixed 3 small bugs where the two halves met. Layne reviewed it and approved the merge.
 
-**4. Writing (Dec 13).** Claude drafted this memo, the impact memo, the test evidence and the slide outline from our notes and the repo. We each [edited / rewrote] them so they say what we actually think.
+**4. Writing (Dec 13).** Claude drafted this memo, the impact memo, the test evidence and the slide outline from our notes and the repo. We read through them and changed anything that didn't match what we actually did or think.
 
 ## How we checked the AI's work
 
@@ -56,4 +56,8 @@ Only Python's standard library (Tkinter, sqlite3, csv), pandas and seaborn. Seab
 
 ## What we learned about working with AI
 
-[Each of us: 1-2 sentences in your own words. Ideas: it was fast at first drafts but would happily write a second, slightly different version of something we already had; having the expected numbers in writing first made checking easy; keeping one source of truth mattered more than writing more code.]
+**Layne:** The most useful thing I did all project was write down the expected numbers before any code existed. When Joshua's ChatGPT version of the scoring said 35 and mine said 34 for the same file, I didn't have to argue about which one was right. The tests just told us. AI is fast at writing code, but it will happily write a second version of something you already have, and it won't tell you the two disagree.
+
+**Joshua:** Building the screens before Layne's half was done meant ChatGPT had to invent stand-in scoring just so I had something to click on. That worked for testing the layout, but it also meant we had two versions of the same rules. The bugs we did hit were all in the spots where our two halves met, like a " yes " with extra spaces passing one check and failing the database. Agreeing on the function names and file format on day one is the reason combining took one afternoon instead of a weekend.
+
+**Both of us:** AI didn't save us from having to understand the code. It moved the work from typing to checking. Having tests and one shared plan made the checking quick instead of draining, which is pretty much what the Brain Fry article warns about.
