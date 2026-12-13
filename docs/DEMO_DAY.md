@@ -30,6 +30,6 @@ The app saves its database (`cybershield.db`) and reports into its own folder, w
 ## Backup plan (have both ready)
 
 1. **A laptop that already runs the app.** Install everything and run through the demo on it the night before. Bring the charger and a laptop-to-projector adapter (HDMI or USB-C).
-2. **A 2-minute screen recording of the demo**, saved on that laptop and on a USB stick. On Windows, Win+Alt+R records the window (Xbox Game Bar). On a Mac, use Cmd+Shift+5. Follow the same steps as slide 5.
+2. **A 2-minute screen recording of the demo**, saved on that laptop and on a USB stick. On Windows, Win+Alt+R records the window (Xbox Game Bar). On a Mac, use Cmd+Shift+5. Follow the same steps as slide 3.
 
 If the live setup fails, don't troubleshoot in front of the class. Say "we'll switch to our backup" and move on.

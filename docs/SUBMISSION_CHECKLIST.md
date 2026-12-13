@@ -26,7 +26,7 @@ Due **Tue Dec 15, 2026, 9:30am**.
 | Test evidence, expected vs. actual | Ready, except the GUI hand-check column | `TEST_EVIDENCE.md`, `test_output.md` |
 | AI use memo | Draft ready, has [blanks] | `AI_USE_MEMO.md` |
 | Contribution note from each of us | Drafts ready, each person confirms | `CONTRIBUTIONS.md` |
-| Presentation, 5-8 min, both speak | Outline and speaker notes ready (about 7 min) | `PRESENTATION.md` (plus slides) |
+| Presentation, 5-8 min, both speak | 4 slides with speaker notes (about 7 min) | `PRESENTATION.md` (plus slides) |
 
 ## Still to do (both of us)
 
