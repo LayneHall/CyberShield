@@ -16,6 +16,14 @@ The demo runs live on the professor's computer, so we can't assume anything is i
 
 The app saves its database (`cybershield.db`) and reports into its own folder, wherever you extracted it, so Downloads or the Desktop work fine. We tested launching it from a different folder and it still saved in the right place. Avoid folders the computer locks down, like Program Files or a read-only network drive.
 
+## The slides
+
+The slides are in the repo, so they come with the ZIP. They're also downloadable on their own from GitHub:
+- `docs/presentation/CyberShield_slides.pptx`: opens in PowerPoint, with the speaker notes for each slide
+- `docs/presentation/CyberShield_slides.pdf`: the same 4 slides as a PDF, if PowerPoint isn't installed
+
+Put a copy on a USB stick too, just in case.
+
 ## If something goes wrong
 
 | Problem | Fix |

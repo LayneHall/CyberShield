@@ -1,6 +1,6 @@
 # Presentation Plan (4 slides, about 7 minutes, limit 5-8)
 
-Layne speaks for about 3 minutes 15 seconds and Joshua for about 3 minutes 30 seconds. The speaker notes are in the slide deck too.
+Layne speaks for about 3 minutes 15 seconds and Joshua for about 3 minutes 30 seconds. The slides are in `docs/presentation/` (PowerPoint with speaker notes, plus a PDF).
 
 | # | Slide | Who | Time | Running total |
 |---|---|---|---|---|
