@@ -17,7 +17,9 @@ Split: **Layne** about 3.5 min, **Joshua** about 3.5 min. Both of us speak, and 
 
 If we run long, shorten the demo (skip export). If we run short, Layne can walk through the Riverside math on slide 4.
 
-**Before we present:** open the app, delete `cybershield.db` so history starts empty, and have the `sample_data` folder ready. Have `python score_file.py sample_data/vulnerable_org_v1.csv` ready in a terminal as a backup if the window misbehaves.
+**Before we present:** the demo runs on the professor's computer, so follow `DEMO_DAY.md` to set it up there first. Once it's running, delete `cybershield.db` so history starts empty, and have the `sample_data` folder ready.
+
+**Backup:** our own laptop with the app already running, plus a 2-minute screen recording of the demo. If the live setup fails, switch to the backup and keep going. Don't troubleshoot in front of the class. `python score_file.py sample_data/vulnerable_org_v1.csv` also works as a last resort if only the window breaks.
 
 ---
 
@@ -50,6 +52,8 @@ If we run long, shorten the demo (skip export). If we run short, Layne can walk 
 3. Import `vulnerable_org_v2.csv`. "Same office a month later, after they fixed some things. Down to 34, Moderate."
 4. History tab, search "Riverside Dental", Ctrl-click both, Compare. "Overall went down 21 points. Passwords, data and staff training all improved. The other three stayed the same, which tells them where to look next."
 5. Export report (if there's time). "And they can export this to Excel to hand to whoever does their IT."
+
+**If the app won't run on the professor's computer:** switch to the backup laptop, or play the screen recording and talk over it.
 
 ## 6. When the input is bad (Layne, 0:30)
 **On the slide:** `bad_input.csv`: "Maybe" as an answer, 2 questions missing → app lists all 3 problems, saves nothing, doesn't crash.

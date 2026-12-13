@@ -63,7 +63,7 @@ The GUI itself (T6, T7) is checked by hand. See LAYNE_NOTES.md for expected vs. 
 
 ## Submission documents
 
-In `docs/`: the strategic impact memo, test evidence (expected vs. actual), AI use memo, contribution notes, a code explainer and the presentation plan. Start with `docs/SUBMISSION_CHECKLIST.md`.
+In `docs/`: the strategic impact memo, test evidence (expected vs. actual), AI use memo, contribution notes, a code explainer and the presentation plan. Start with `docs/SUBMISSION_CHECKLIST.md`. For running the demo on someone else's computer, see `docs/DEMO_DAY.md`.
 
 ## Who built what
 

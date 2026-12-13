@@ -36,3 +36,4 @@ Due **Tue Dec 15, 2026, 9:30am**.
 4. **One of us, on a real Windows or Mac computer:** download the repo fresh, follow the README exactly, and fill in the "What we saw" column in `TEST_EVIDENCE.md`. Take 2-3 screenshots (dashboard, compare, bad_input error) for the slides and test evidence.
 5. **Both:** read the Brain Fry article itself if you can get to it (HBR, "When Using AI Leads to 'Brain Fry'", March 5, 2026). Our summary came from BCG's announcement and news coverage, since the full article is behind HBR's paywall.
 6. **Both:** rehearse the talk twice and time it. Aim for about 7 minutes.
+7. **Demo day:** the demo runs on the professor's computer. Follow `DEMO_DAY.md`: ask the professor ahead of time if Python is installed, set it up early, and bring a backup laptop with the app running plus a screen recording.
